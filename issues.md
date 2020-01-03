@@ -11,9 +11,6 @@ https://github.com/kassonlab/gmxapi/issues/31
 Revisit MDHolder gromacs
 https://github.com/kassonlab/gmxapi/issues/32
 
-Use Travis-CI with docker images
-https://github.com/kassonlab/gmxapi/issues/33
-
 checkpoint for data nodes
 https://github.com/kassonlab/gmxapi/issues/34
 
@@ -28,9 +25,6 @@ https://github.com/kassonlab/gmxapi/issues/37
 
 Avoid stdlib and templates at API boundaries
 https://github.com/kassonlab/gmxapi/issues/38
-
-multiple MD elements in a single workflow
-https://github.com/kassonlab/gmxapi/issues/39
 
 reusable output node
 https://github.com/kassonlab/gmxapi/issues/40
@@ -134,9 +128,6 @@ https://github.com/kassonlab/gmxapi/issues/87
 Reorganize Context and WorkSpec hierarchy enhancement
 https://github.com/kassonlab/gmxapi/issues/88
 
-Implicit context stored in Python module variable task
-https://github.com/kassonlab/gmxapi/issues/90
-
 Thinner WorkSpec task
 https://github.com/kassonlab/gmxapi/issues/91
 
@@ -170,12 +161,6 @@ https://github.com/kassonlab/gmxapi/issues/113
 sample_restraint can't find gromacs_mpi-config.cmake task
 https://github.com/kassonlab/gmxapi/issues/115
 
-inconsistent gmx.Status and gmx.core.Status bug question
-https://github.com/kassonlab/gmxapi/issues/121
-
-map gmxapi C++ exceptions to Python gmx.exceptions
-https://github.com/kassonlab/gmxapi/issues/125
-
 Trajectory continuations need testing
 https://github.com/kassonlab/gmxapi/issues/131
 
@@ -190,9 +175,6 @@ https://github.com/kassonlab/gmxapi/issues/139
 
  restraint potential calculator inputs are confusing enhancement
 https://github.com/kassonlab/gmxapi/issues/140
-
-build MPI for continuous integration testing
-https://github.com/kassonlab/gmxapi/issues/141
 
 Consolidate gmx::restraint::Manager with gmx::Context enhancement gmxapi gromacs
 https://github.com/kassonlab/gmxapi/issues/145
@@ -209,12 +191,6 @@ https://github.com/kassonlab/gmxapi/issues/148
  Add CMake logic to use FindPython instead of FindPythonInterp and FindPythonLibs
 https://github.com/kassonlab/gmxapi/issues/150
 
-Need to manage src/gmx/version.in `release` attribute
-https://github.com/kassonlab/gmxapi/issues/152
-
-comment on GROMACS source code retrieval for readthedocs and BUILDGROMACS builds. question task
-https://github.com/kassonlab/gmxapi/issues/153
-
 Name of Python module is not clear enough in sample_restraint docs.
 https://github.com/kassonlab/gmxapi/issues/161
 
@@ -226,7 +202,6 @@ https://github.com/kassonlab/gmxapi/issues/182
 
  plugin::EnsembleResources has a clumsy protocol bug sample_restraint
 https://github.com/kassonlab/gmxapi/issues/186
-
 
 Simulation input tools enhancement gmxapi
 https://github.com/kassonlab/gmxapi/issues/187
@@ -278,9 +253,6 @@ https://github.com/kassonlab/gmxapi/issues/215
 
 Provide more support for GROMACS Jenkins testing. gmxapi sample_restraint
 https://github.com/kassonlab/gmxapi/issues/216
-
-docker images for 0.0.7 gmxapi gromacs sample_restraint task
-https://github.com/kassonlab/gmxapi/issues/230
 
 Avoid race conditions from unsynchronized ensembles enhancement gmxapi
 https://github.com/kassonlab/gmxapi/issues/231
